@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <color name="light_blue_50">#E3F2FD</color>
+    <color name="light_blue_700">#0288D1</color>
+    <color name="light_green_50">#E8F5E9</color>
+    <color name="light_green_700">#689F38</color>
+    <color name="orange_50">#FFF3E0</color>
+    <color name="orange_700">#F57C00</color>
+    <color name="purple_50">#F3E5F5</color>
+    <color name="purple_700">#7B1FA2</color>
+</resources>
