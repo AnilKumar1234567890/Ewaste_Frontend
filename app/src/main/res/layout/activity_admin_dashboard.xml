@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".AdminDashboardActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:title="Admin Dashboard" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Overview of platform activity" />
+
+    <!-- Stats Cards -->
+    <com.google.android.material.card.MaterialCardView style="@style/AdminDashboardCard">
+        <include layout="@layout/item_admin_stat" android:id="@+id/stat_users"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/AdminDashboardCard">
+        <include layout="@layout/item_admin_stat" android:id="@+id/stat_pickups"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/AdminDashboardCard">
+        <include layout="@layout/item_admin_stat" android:id="@+id/stat_sold"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/AdminDashboardCard">
+        <include layout="@layout/item_admin_stat" android:id="@+id/stat_payments"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:text="Quick Actions"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Quick Actions -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:columnCount="2">
+
+        <include layout="@layout/item_admin_action" android:id="@+id/action_manage_centers"/>
+        <include layout="@layout/item_admin_action" android:id="@+id/action_price_rates"/>
+        <include layout="@layout/item_admin_action" android:id="@+id/action_sell_requests"/>
+        <include layout="@layout/item_admin_action" android:id="@+id/action_reports"/>
+
+    </GridLayout>
+
+</LinearLayout>

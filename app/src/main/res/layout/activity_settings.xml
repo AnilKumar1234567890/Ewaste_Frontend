@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".SettingsActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:title="Settings" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <TextView
+        style="@style/SettingsMenuItem"
+        android:drawableStart="@drawable/ic_settings_notifications"
+        android:text="Notifications" />
+
+    <TextView
+        style="@style/SettingsMenuItem"
+        android:drawableStart="@drawable/ic_settings_language"
+        android:text="Language" />
+
+    <TextView
+        style="@style/SettingsMenuItem"
+        android:drawableStart="@drawable/ic_settings_privacy"
+        android:text="Privacy" />
+
+    <TextView
+        style="@style/SettingsMenuItem"
+        android:drawableStart="@drawable/ic_settings_terms"
+        android:text="Terms &amp; Conditions" />
+
+    <TextView
+        style="@style/SettingsMenuItem"
+        android:drawableStart="@drawable/ic_settings_about"
+        android:text="About" />
+
+    <TextView
+        style="@style/SettingsMenuItem"
+        android:drawableStart="@drawable/ic_settings_help"
+        android:text="Help &amp; Support" />
+
+</LinearLayout>

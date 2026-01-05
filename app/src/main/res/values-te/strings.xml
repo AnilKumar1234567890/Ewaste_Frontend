@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E-Waste Connect</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="log_in">Log In</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="continue_with_google">Continue with Google</string>
+
+    <!-- Language Screen -->
+    <string name="language_english">English\nEnglish</string>
+    <string name="language_hindi">Hindi\nहिन्दी</string>
+    <string name="language_telugu">Telugu\nతెలుగు</string>
+    <string name="language_tamil">Tamil\nதமிழ்</string>
+
+</resources>
